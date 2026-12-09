@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To Do List</title>
+    <link rel="stylesheet" href="css.css">
+    
+</head>
+<body>
+
+    <div class="cont">
+
+        <h1>MY TO DO LIST </h1>
+        <p>A little progress every day</p>
+ <div class="task-stats">
+
+    <div>
+        <h2 id="totalTasks">0</h2>
+        <p>Total Tasks</p>
+    </div>
+
+    <div>
+        <h2 id="completedTasks">0</h2>
+        <p>Completed</p>
+    </div>
+
+    <div>
+        <h2 id="remainingTasks">0</h2>
+        <p>Remaining</p>
+    </div>
+    </div>
+    <div class="progress-section">
+
+    <p>Your Progress ♡</p>
+
+    <div class="progress-bar">
+        <div id="progressFill"></div>
+    </div>
+
+    <p id="progressText">0% completed</p>
+
+
+
+</div>
+
+        <div class="input-group">
+
+            <input type="text" id="taskInput" placeholder="Write your task...">
+<select id="taskCategory">
+    <option value="Study">Study</option>
+    <option value="Personal">Personal</option>
+    <option value="Work">Work</option>
+</select>
+            <button id="addBtn">Add Task +</button>
+
+        </div>
+
+        
+    <ul id="taskList">
+        
+    </ul>
+        
+
+    </div>
+    
+   
+<script src="java.js"></script>
+</body>
+</html>
